@@ -57,13 +57,13 @@ The build never calls GitHub. Commit the new JSON file.
 
 ## Rebuild the decks
 
-The deck sources are in `/Users/bitfalt/Developer/talks` and are not in this repo.
+The deck sources are in `/Users/bitfalt/Developer/personal/talks` and are not in this repo.
 
 ```sh
 cd scripts/decks
-python3 build-public-decks.py /Users/bitfalt/Developer/talks/stellar-workshop-talk out/stellar-sessions-1.html
-python3 build-public-decks.py /Users/bitfalt/Developer/talks/stellar-x402-talk out/stellar-sessions-2.html
-python3 build-public-decks.py /Users/bitfalt/Developer/talks/stellar-web3-onboarding-talk out/stellar-sessions-3.html
+python3 build-public-decks.py /Users/bitfalt/Developer/personal/talks/stellar-workshop-talk out/stellar-sessions-1.html
+python3 build-public-decks.py /Users/bitfalt/Developer/personal/talks/stellar-x402-talk out/stellar-sessions-2.html
+python3 build-public-decks.py /Users/bitfalt/Developer/personal/talks/stellar-web3-onboarding-talk out/stellar-sessions-3.html
 bun verify.mjs                 # serves out/ and public/ over HTTP: slide count, no notes, assets, arrow navigation
 for n in 1 2 3; do cp out/stellar-sessions-$n.html ../../public/talks/stellar-sessions-$n/index.html; done
 ```

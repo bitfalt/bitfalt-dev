@@ -6,7 +6,7 @@ import { chromium } from "playwright"
 
 const HERE = path.dirname(fileURLToPath(import.meta.url))
 const PUBLIC = path.join(HERE, "..", "..", "public")
-const TALKS = "/Users/bitfalt/Developer/talks"
+const TALKS = "/Users/bitfalt/Developer/personal/talks"
 const BROWSER = process.env.CHROMIUM || "/Applications/Helium.app/Contents/MacOS/Helium"
 const DECKS = [
 	{ slug: "stellar-sessions-1", src: "stellar-workshop-talk", slides: 61 },
